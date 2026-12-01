@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 100 100"
+     fill="none"
+     stroke="#ffffff"
+     stroke-width="3">
+  <path d="
+    M22 5V18 M36 5V18 M50 5V18 M64 5V18 M78 5V18
+    M22 82V95 M36 82V95 M50 82V95 M64 82V95 M78 82V95
+    M5 22H18 M5 36H18 M5 50H18 M5 64H18 M5 78H18
+    M82 22H95 M82 36H95 M82 50H95 M82 64H95 M82 78H95"/>
+  <rect x="18" y="18" width="64" height="64" rx="5"/>
+  <path stroke-linejoin="round" d="
+    M28 64V36L40 51L50 36V64
+    M58 36H69
+    Q79 36 76 46
+    Q74 51 58 51
+    M58 36V64
+    M66 51L77 64"/>
+</svg>
